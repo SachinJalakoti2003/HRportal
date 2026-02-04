@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Offer Letter - Webflash IT Solution</title>
+    <style>
+        @page {
+            margin: 1cm;
+        }
+
+        body {
+            font-family: Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.4;
+        }
+
+        .border-top {
+            width: 100%;
+            height: 5px;
+            background-color: #0d2c5c;
+            margin-bottom: 20px;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .header-table {
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        .company-name {
+            font-size: 24px;
+            font-weight: bold;
+            color: #0d2c5c;
+        }
+
+        .company-name span {
+            font-size: 14px;
+            color: #555;
+            font-weight: normal;
+        }
+
+        .address-bar {
+            font-size: 10px;
+            color: #666;
+            border-bottom: 1px solid #d4af37;
+            padding-bottom: 8px;
+            margin-bottom: 30px;
+        }
+
+        .doc-title {
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            color: #0d2c5c;
+            margin-bottom: 30px;
+        }
+
+        .info-table {
+            width: 100%;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .subject {
+            font-weight: bold;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .content {
+            font-size: 13px;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+
+        .section-header {
+            width: 100%;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            font-size: 15px;
+            font-weight: bold;
+            color: #0d2c5c;
+            width: 160px;
+        }
+
+        .section-line {
+            border-bottom: 1px solid #d4af37;
+        }
+
+        .acceptance-text {
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+
+        .sig-table {
+            width: 100%;
+            margin-top: 20px;
+            font-size: 12px;
+        }
+
+        .sig-underline {
+            border-bottom: 1px solid #333;
+        }
+
+        .ceo-section {
+            margin-top: 30px;
+        }
+
+        .footer-border {
+            width: 100%;
+            height: 10px;
+            background-color: #0d2c5c;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="border-top"></div>
+
+    <div class="container">
+        <table class="header-table">
+            <tr>
+                <td>
+                    <div class="company-name">Webflash<br><span>IT Solution</span></div>
+                </td>
+            </tr>
+        </table>
+
+        <div class="address-bar">
+            Pradhikaran, Nigdi, Pimpri-Chinchwad | Maharashtra – 411044
+        </div>
+
+        <div class="doc-title">OFFER LETTER</div>
+
+        <table class="info-table">
+            <tr>
+                <td style="width: 70%;">
+                    <strong>To,</strong><br>
+                    {{ employee_name }},<br>
+                    {{ employee_address }}
+                </td>
+                <td style="width: 30%; text-align: right; vertical-align: top;">
+                    <strong>Date:</strong> {{ date }}
+                </td>
+            </tr>
+        </table>
+
+        <div class="subject">Subject: Offer of Employment</div>
+
+        <div class="content">
+            <p>Dear {{ employee_name }},</p>
+            <p>We are pleased to offer you the position of <span class="bold">{{ position }}</span> at <span
+                    class="bold">Webflash IT Solution</span>. Based on your qualifications, skills, and performance
+                during the selection process, we believe you will be a valuable addition to our organization.</p>
+            <p>Your employment will commence on <span class="bold">{{ joining_date }}</span>. You will be reporting to
+                the respective department head and will be expected to carry out the responsibilities and duties
+                associated with your role in accordance with company policies.</p>
+            <p>The detailed terms and conditions of <span class="bold">employment</span>, including compensation,
+                benefits, and work guidelines, will be shared with you at the time of joining.</p>
+            <p>We welcome you to <span class="bold">Webflash IT Solution</span> and look forward to a successful and
+                long-term professional association with you.</p>
+        </div>
+
+        <table class="section-header">
+            <tr>
+                <td class="section-title">Acceptance of Offer</td>
+                <td class="section-line"></td>
+            </tr>
+        </table>
+
+        <div class="acceptance-text">
+            I, {{ employee_name }}, hereby accept the offer of employment with <span class="bold">Webflash IT
+                Solution</span> for the position of {{ position }} and agree to join the organization on {{ joining_date
+            }} under the terms and conditions mentioned above.
+        </div>
+
+        <table class="sig-table">
+            <tr>
+                <td style="width: 20%;">Employee Signature:</td>
+                <td class="sig-underline" style="width: 25%;"></td>
+                <td style="width: 10%;"></td>
+                <td style="width: 10%;">Date:</td>
+                <td class="sig-underline" style="width: 25%;"></td>
+            </tr>
+        </table>
+
+        <div class="ceo-section">
+            <table class="section-header">
+                <tr>
+                    <td class="section-title">For Webflash IT Solution</td>
+                    <td class="section-line"></td>
+                </tr>
+            </table>
+            <div style="font-size: 13px; font-weight: bold; margin-bottom: 5px;">Authorized Signatory</div>
+            <div style="font-size: 11px; color: #666; margin-bottom: 20px;">Chief Executive Officer (CEO)</div>
+
+            <table class="sig-table">
+                <tr>
+                    <td style="width: 20%;">Signature:</td>
+                    <td class="sig-underline" style="width: 25%;"></td>
+                    <td style="width: 10%;"></td>
+                    <td style="width: 10%;">Date:</td>
+                    <td class="sig-underline" style="width: 25%;"></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="footer-border"></div>
+</body>
+
+</html>
